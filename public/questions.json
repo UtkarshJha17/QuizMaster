@@ -1,0 +1,158 @@
+{
+  "easy": [
+    {
+      "question": "Who is known as the 'God of Cricket'?",
+      "options": ["Virat Kohli", "MS Dhoni", "Sachin Tendulkar", "Rohit Sharma"],
+      "answer": "Sachin Tendulkar"
+    },
+    {
+      "question": "Which planet is known as the Blue Planet?",
+      "options": ["Earth", "Mars", "Neptune", "Venus"],
+      "answer": "Earth"
+    },
+    {
+      "question": "What is the national animal of India?",
+      "options": ["Lion", "Tiger", "Elephant", "Leopard"],
+      "answer": "Tiger"
+    },
+    {
+      "question": "How many players are there in a cricket team?",
+      "options": ["9", "10", "11", "12"],
+      "answer": "11"
+    },
+    {
+      "question": "Water freezes at what temperature (Celsius)?",
+      "options": ["0°C", "10°C", "32°C", "100°C"],
+      "answer": "0°C"
+    },
+    {
+      "question": "Which country hosts the Wimbledon Tennis Championship?",
+      "options": ["Australia", "England", "USA", "France"],
+      "answer": "England"
+    },
+    {
+      "question": "Which vitamin do we get from sunlight?",
+      "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+      "answer": "Vitamin D"
+    },
+    {
+      "question": "How many continents are there in the world?",
+      "options": ["5", "6", "7", "8"],
+      "answer": "7"
+    },
+    {
+      "question": "Which cricketer is known as 'Captain Cool'?",
+      "options": ["Sourav Ganguly", "MS Dhoni", "Virat Kohli", "Kapil Dev"],
+      "answer": "MS Dhoni"
+    },
+    {
+      "question": "The Sun rises in the?",
+      "options": ["North", "South", "East", "West"],
+      "answer": "East"
+    }
+  ],
+  "medium": [
+    {
+      "question": "Which country won the first Cricket World Cup in 1975?",
+      "options": ["India", "Australia", "England", "West Indies"],
+      "answer": "West Indies"
+    },
+    {
+      "question": "What is the chemical symbol for gold?",
+      "options": ["Ag", "Au", "Pb", "Go"],
+      "answer": "Au"
+    },
+    {
+      "question": "Who was the first President of India?",
+      "options": ["Dr. Rajendra Prasad", "Jawaharlal Nehru", "S. Radhakrishnan", "Mahatma Gandhi"],
+      "answer": "Dr. Rajendra Prasad"
+    },
+    {
+      "question": "What is the boiling point of water at sea level?",
+      "options": ["90°C", "95°C", "100°C", "110°C"],
+      "answer": "100°C"
+    },
+    {
+      "question": "Who scored the first double century in ODI cricket?",
+      "options": ["Virender Sehwag", "Rohit Sharma", "Sachin Tendulkar", "Chris Gayle"],
+      "answer": "Sachin Tendulkar"
+    },
+    {
+      "question": "Which element is essential for breathing?",
+      "options": ["Carbon", "Oxygen", "Nitrogen", "Hydrogen"],
+      "answer": "Oxygen"
+    },
+    {
+      "question": "Which Indian city is known as the 'City of Joy'?",
+      "options": ["Delhi", "Mumbai", "Kolkata", "Chennai"],
+      "answer": "Kolkata"
+    },
+    {
+      "question": "How many bones are there in an adult human body?",
+      "options": ["206", "210", "208", "200"],
+      "answer": "206"
+    },
+    {
+      "question": "Who was the captain of the Indian cricket team during the 1983 World Cup victory?",
+      "options": ["Sunil Gavaskar", "Kapil Dev", "Ravi Shastri", "Mohinder Amarnath"],
+      "answer": "Kapil Dev"
+    },
+    {
+      "question": "Which gas is used in the process of photosynthesis?",
+      "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+      "answer": "Carbon Dioxide"
+    }
+  ],
+  "hard": [
+    {
+      "question": "Who was the first batsman to score 10,000 runs in Test cricket?",
+      "options": ["Sunil Gavaskar", "Sachin Tendulkar", "Brian Lara", "Allan Border"],
+      "answer": "Sunil Gavaskar"
+    },
+    {
+      "question": "What is the powerhouse of the cell?",
+      "options": ["Nucleus", "Ribosome", "Mitochondria", "Chloroplast"],
+      "answer": "Mitochondria"
+    },
+    {
+      "question": "In which year did India win its first Olympic gold medal as a free nation?",
+      "options": ["1948", "1952", "1956", "1960"],
+      "answer": "1948"
+    },
+    {
+      "question": "Who was the first bowler to take 500 wickets in Test cricket?",
+      "options": ["Muttiah Muralitharan", "Courtney Walsh", "Shane Warne", "Anil Kumble"],
+      "answer": "Courtney Walsh"
+    },
+    {
+      "question": "What is the scientific name of the human species?",
+      "options": ["Homo erectus", "Homo habilis", "Homo sapiens", "Homo neanderthalensis"],
+      "answer": "Homo sapiens"
+    },
+    {
+      "question": "Who discovered the electron?",
+      "options": ["J.J. Thomson", "Ernest Rutherford", "Niels Bohr", "James Chadwick"],
+      "answer": "J.J. Thomson"
+    },
+    {
+      "question": "Which Indian cricketer was nicknamed 'The Wall'?",
+      "options": ["Sourav Ganguly", "Rahul Dravid", "Anil Kumble", "VVS Laxman"],
+      "answer": "Rahul Dravid"
+    },
+    {
+      "question": "What is the SI unit of Force?",
+      "options": ["Joule", "Newton", "Pascal", "Watt"],
+      "answer": "Newton"
+    },
+    {
+      "question": "Who was the first Indian to travel in space?",
+      "options": ["Kalpana Chawla", "Rakesh Sharma", "Sunita Williams", "Vikram Sarabhai"],
+      "answer": "Rakesh Sharma"
+    },
+    {
+      "question": "Which part of the human brain controls balance and coordination?",
+      "options": ["Cerebrum", "Cerebellum", "Medulla", "Thalamus"],
+      "answer": "Cerebellum"
+    }
+  ]
+}
